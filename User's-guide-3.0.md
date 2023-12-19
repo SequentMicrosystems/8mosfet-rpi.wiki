@@ -59,7 +59,7 @@ leaves the remaining 24 GPIOs available for the user.
 
 ![image](https://github.com/SequentMicrosystems/8mosind-rpi/assets/63238534/91231c49-af56-403a-b1de-e570dc17b355)
 
-> You do not need the jumpers when using only one card. See `Stack Level Jumpers` section if you plan to use multiple cards.
+> You do not need the jumpers when using only one card. See [Stack Level Jumpers](#stack-level-jumpers) section if you plan to use multiple cards.
 
 4. All the required female mating connectors.
 
